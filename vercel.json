@@ -1,0 +1,23 @@
+{
+  "headers": [
+    {
+      "source": "/(orgs|team|review|highlight/.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/highlight/:token",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/review",
+      "destination": "/index.html"
+    }
+  ]
+}

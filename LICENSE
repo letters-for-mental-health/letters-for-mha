@@ -1,0 +1,10 @@
+Copyright (c) 2026 International Letters for Mental Health Alliance (LMHA). All rights reserved.
+
+This repository is public so people can read how the ilmha.org site works.
+No license is granted to copy, modify, distribute or reuse this code, content,
+text, images or logos, in whole or in part, without written permission from LMHA.
+
+Third-party files keep their own licenses (for example public/flags/LICENSE.txt
+and the packages listed in package.json).
+
+Contact: hello@ilmha.org
