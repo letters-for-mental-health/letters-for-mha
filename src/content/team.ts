@@ -35,10 +35,10 @@ export type Person = {
 export const cofounders: Person[] = [
   {
     name: 'Nikhilesh Suravarjjala',
-    role: 'Co-founder',
+    role: 'Founder',
     photo: nikhileshPhoto,
     photoPosition: '50% 30%',
-    bio: 'Co-founder of Dear Future Me and the International Letters for Mental Health Alliance.',
+    bio: 'Founder of the International Letters for Mental Health Alliance and co-founder of Dear Future Me.',
   },
   {
     name: 'Tanvi Bharadwaj',

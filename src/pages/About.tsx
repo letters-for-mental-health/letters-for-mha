@@ -94,7 +94,7 @@ export default function About() {
       </Section>
       )}
 
-      <Section id="founders" title="Our co-founders">
+      <Section id="founders" title="Our founders">
         <div className="grid gap-14 sm:grid-cols-2 sm:gap-10 lg:gap-20">
           {cofounders.map((p, i) => (
             <Reveal key={p.name} delay={i * 0.12} className={i % 2 ? 'sm:mt-28' : ''}>

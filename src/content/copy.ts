@@ -84,7 +84,7 @@ export const home: HomeCopy = {
     steps: [
       {
         title: 'Pick an issue',
-        body: 'LMHA\'s co-founders and Directors of Policy choose each campaign\'s issue from what clubs and directors keep raising, like counselor wait times or mental health days.',
+        body: 'LMHA\'s founders and Directors of Policy choose each campaign\'s issue from what clubs and directors keep raising, like counselor wait times or mental health days.',
       },
       {
         title: 'Clubs write',
