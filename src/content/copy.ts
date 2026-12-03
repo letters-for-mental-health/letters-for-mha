@@ -142,7 +142,7 @@ export const home: HomeCopy = {
       anonymizedTag: 'Anonymized',
       uploadInstead: 'Wrote it on paper? Send a photo instead',
       typeInstead: 'Type it instead',
-      privacyLine: 'A person on our team takes names and clubs off before any letter is shared.',
+      privacyLine: 'A person on our team takes names and clubs off before any letter is shared. Anonymized letters (names removed) may be shared with lawmakers, and what we send them can become public record.',
       uploadLabel: 'Your letter',
       uploadChoose: 'Choose a file',
       uploadDrop: 'or drop it here',
@@ -226,7 +226,7 @@ export const privacyPage = {
       body: [
         'Only Dear Future Me admins can open the database where your letter is kept. Nobody else can.',
         'Directors of State Outreach, and the people who receive letters (school boards, council offices and legislators), only see letters after names and identifying details are taken out.',
-        'Letters are never posted publicly or sold.',
+        'We never post your letter on our site or sell it. Anonymized letters (names removed) that we send to lawmakers can become public record.',
       ],
     },
     {
