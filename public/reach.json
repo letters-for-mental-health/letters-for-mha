@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "states_confirmed": [
     "Arizona",
     "California",
@@ -18,7 +18,6 @@
     "North Carolina",
     "Pennsylvania",
     "Texas",
-    "US Virgin Islands",
     "Utah",
     "Virginia"
   ],
@@ -68,7 +67,7 @@
     "Zimbabwe"
   ],
   "counts": {
-    "states_confirmed": 20,
+    "states_confirmed": 19,
     "states_talking": 9,
     "countries_confirmed": 12,
     "countries_talking": 18
