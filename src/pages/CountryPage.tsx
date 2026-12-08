@@ -113,7 +113,7 @@ export default function CountryPage({ slug, country }: { slug: string; country: 
 
       {partner && (
         <section aria-labelledby="partner-h" className="mt-12 rounded-2xl p-6 sm:p-8" style={{ background: 'var(--c-band)', color: 'var(--c-ink)' }}>
-          <h2 id="partner-h" className="font-serif text-[1.4rem] font-semibold">Our partner</h2>
+          <h2 id="partner-h" className="font-serif text-[1.4rem] font-semibold">{partner.heading ?? 'Our partner'}</h2>
           {logo && (
             <img src={logo} alt={`${partner.name} logo`} className="mt-4 max-h-16 w-auto" onError={(e) => (e.currentTarget.hidden = true)} />
           )}

@@ -50,7 +50,7 @@ function Divider() {
 }
 
 const design: CountryDesign = {
-  colors: { ink: '#0D3B27', paper: '#F7FCF9', band: '#E3F4EA', accent: GREEN },
+  colors: { ink: '#1F2C70', paper: '#F7FCF9', band: '#E3F4EA', accent: GREEN },
   Hero,
   Divider,
 };

@@ -45,7 +45,8 @@ export type Country = {
   status: 'draft' | 'live';
   /** 2 to 3 sentences. */
   intro: string;
-  partner?: { name: string; url?: string; credit?: string };
+  /** heading: replaces "Our partner" when the organization has not approved that wording. */
+  partner?: { name: string; url?: string; credit?: string; heading?: string };
   /** First name + last initial only, e.g. "Priya S." */
   director?: string;
   /** 6-digit hex. Missing or low-contrast colors fall back to the LMHA default. logo: path under public/countries/<slug>/ */
@@ -208,7 +209,10 @@ export const countries: Record<string, Country> = {
     name: 'Ireland',
     flag: '🇮🇪',
     status: 'draft',
-    local: { lang: 'ga', name: 'Éire', intro: 'An rud ar mhaith le daltaí in Éirinn go dtuigfeadh a scoileanna, a bpobail agus an rialtas faoi shláinte mheabhrach.' }, // Irish, national language
+    local: { lang: 'ga', name: 'Éire', intro: 'An rud ar bhfuil fonn ar dhaltaí in Éirinn go dtuigfeadh a scoileanna, a bpobail agus a rialtas faoi shláinte mheabhrach.' }, // Irish, national language; wording from ISSU, Dec 6, 2026
+    // ISSU's written OK for the name and logo on this page: lmha-ops site/docs/partner-oks.md
+    partner: { name: 'Irish Second-Level Students\u2019 Union (ISSU)', url: 'https://www.issu.ie', heading: 'Working with' },
+    theme: { logo: 'issu-logo.png' }, // ISSU dark blue #1F2C70 is the ink colour in country-design/designs/ireland.tsx
     intro: 'What students in Ireland want their schools, communities and government to understand about mental health.',
     resources: [
       {
