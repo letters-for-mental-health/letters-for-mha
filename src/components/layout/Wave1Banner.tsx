@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { X } from 'lucide-react';
 
-// Wave 1 closed Nov 30, 2026. Count = letters received (every row in nlmha_letters), checked Dec 2: 330 received by the Nov 30 deadline (1 later letter goes to the next round). Update by hand if it changes.
-const WAVE_1_LETTERS = 330;
+// Wave 1 closed Nov 30, 2026. Count = letters received (every row in nlmha_letters), 341 on Dec 9 (330 by the Nov 30 deadline, 11 later). Update by hand if it changes.
+const WAVE_1_LETTERS = 341;
 const KEY = 'nlmha-wave1-banner-dismissed';
 
 function wasDismissed() {
