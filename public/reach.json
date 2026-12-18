@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-18",
   "states_confirmed": [
     "Arizona",
     "California",
@@ -36,10 +36,12 @@
     "Canada",
     "England",
     "India",
+    "Ireland",
     "Kenya",
     "Malaysia",
     "Nigeria",
     "Northern Ireland",
+    "Palestine",
     "Philippines",
     "Scotland",
     "Singapore",
@@ -50,14 +52,12 @@
     "Australia",
     "China",
     "Germany",
-    "Ireland",
     "Jamaica",
     "Jordan",
     "Lebanon",
     "Liberia",
     "Norway",
     "Pakistan",
-    "Palestine",
     "Portugal",
     "South Africa",
     "Switzerland",
@@ -69,7 +69,7 @@
   "counts": {
     "states_confirmed": 19,
     "states_talking": 9,
-    "countries_confirmed": 12,
-    "countries_talking": 18
+    "countries_confirmed": 14,
+    "countries_talking": 16
   }
 }
