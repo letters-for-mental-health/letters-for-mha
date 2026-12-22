@@ -118,7 +118,7 @@ export const home: HomeCopy = {
 
   writeLetter: {
     heading: 'Write a letter',
-    intro: 'Our goal is to deliver letters to Senator Lena Gonzalez\'s office in early December. We cannot promise any outcome. ' + (roundClosed() ? 'Our first round of letters closed on Monday, November 30. You can still write, and new letters go into the next round.' : 'The last day to send a letter is Monday, November 30.'),
+    intro: 'Our first round of letters closed on Monday, November 30. We have shared selected letters with a California senator\'s office. You can still write, and new letters go into the next round. We cannot promise any outcome.',
     whatsNext: 'We are working on policy in California, ' + (roundClosed() ? 'in touch with' : 'with meetings coming up with') + ' Senator Dave Cortese\'s office and Assemblymember Rebecca Bauer-Kahan\'s office, and we have reached out to the California Department of Education. Soon we will start across the country. Hold tight, more is coming.',
     howTo: 'Pick one question, then write at least four sentences.',
     form: {
