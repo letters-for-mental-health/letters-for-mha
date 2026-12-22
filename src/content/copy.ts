@@ -278,7 +278,7 @@ export const safetyPage = {
     {
       heading: 'What we collect',
       body: [
-        'Letters can be anonymous. Clubs give us only their club name, school and a contact email when they sign up. Apart from that, we only collect basic site usage, explained in our privacy page.',
+        'Letters can be anonymous. When a club signs up, we ask for the club and school name, the approximate number of members, where it is and how it will share letters. We also ask for the name, role and email of the person signing up. Apart from that, we only collect basic site usage, explained in our privacy page.',
         'No parent or guardian consent is needed, because letters are anonymous. Please follow your school\'s rules, and if you are not sure whether you may send a letter, ask your club advisor or a parent or guardian first.',
       ],
     },
