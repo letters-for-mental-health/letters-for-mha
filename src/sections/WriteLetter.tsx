@@ -43,6 +43,8 @@ export function WriteLetter({ campaign }: { campaign?: CampaignConfig } = {}) {
   const [recipient, setRecipient] = useState<Recipient>(campaign ? 'other' : DEFAULT_RECIPIENT);
   const clubsState = useClubs();
   const clubNames = useMemo(() => (clubsState.status === 'ready' && !clubsState.mock ? clubsState.clubs.map((c) => c.name) : []), [clubsState]);
+  // Suggest only clubs with a map location: some sign-ups have not agreed to be listed by name yet. Totals and name matching still use every club.
+  const suggestedClubs = useMemo(() => (clubsState.status === 'ready' && !clubsState.mock ? clubsState.clubs.filter((c) => c.lat !== null).map((c) => c.name) : []), [clubsState]);
   const interacted = useRef(false);
   // ?q=<category>-<n> (home quick-pick, QR links) preselects the question, so the answer box is the first thing they see.
   const [guided, setGuided] = useState<GuidedState>(() => initialGuided(questionFromParam(param('q'))));
@@ -251,7 +253,7 @@ export function WriteLetter({ campaign }: { campaign?: CampaignConfig } = {}) {
                   )}
                   {clubNames.length > 0 && (
                     <datalist id={`${id}-clubs`}>
-                      {clubNames.map((n) => <option key={n} value={n} />)}
+                      {suggestedClubs.map((n) => <option key={n} value={n} />)}
                     </datalist>
                   )}
                 </Field>
